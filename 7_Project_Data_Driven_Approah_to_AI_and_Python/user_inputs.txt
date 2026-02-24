@@ -1,0 +1,11 @@
+Transformational AI: Analyzing Ecommerce Large Datasets for Machine Learning
+Completed by: Shaady Khatab
+—————————————-
+
+Question 1: Strings ints and floats organized in a table
+Question 2: No data seems to be split across several rows for one review
+Question 3: Changed the Display options
+Question 4: MAin Category Column in dataser 2
+Question 5: PCR
+Question 6: Frequency decreases with price
+Question 7: Rating and price seem independent
