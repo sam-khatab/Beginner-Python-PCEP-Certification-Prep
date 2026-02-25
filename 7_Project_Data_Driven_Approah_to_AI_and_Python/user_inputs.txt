@@ -2,10 +2,10 @@ Transformational AI: Analyzing Ecommerce Large Datasets for Machine Learning
 Completed by: Shaady Khatab
 —————————————-
 
-Question 1: Strings ints and floats organized in a table
-Question 2: No data seems to be split across several rows for one review
-Question 3: Changed the Display options
-Question 4: MAin Category Column in dataser 2
-Question 5: PCR
-Question 6: Frequency decreases with price
-Question 7: Rating and price seem independent
+Question 1: Data structured in a table. Data types are strings floats and ints. Columns are rating, title, text images, asin, parent asin, user_id, timestamp, helpful...
+Question 2: I can only see the first 5 items in the dataset
+Question 3: changed setting to dispaly all the table
+Question 4: Dataset consists of only 100 rows
+Question 5: REgression analysis
+Question 6: Frequency is reduced with price
+Question 7: No descernable relationship
